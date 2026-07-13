@@ -1,14 +1,25 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Radical Web Application</title>
-</head>
-<body style="font-family: Arial; text-align:center; margin-top:100px;">
-    <h1>🚀 Welcome to Radical Web Application</h1>
-    <h2>Successfully Deployed using Jenkins CI/CD Pipeline</h2>
+<form action="action_page.php">
+   <div class="container">
+    <h1>Radical Student Registration!</h1>
+    <p>Please fill in this form!</p>
+    <hr>
 
-    <p>GitHub ➜ Jenkins ➜ Maven ➜ Tomcat</p>
+    <label for="email"><b>Email</b></label>
+    <input type="text" placeholder="Enter Email" name="email" id="email" required>
 
-    <h3>Developed by Samyak Badave</h3>
-</body>
-</html>
+    <label for="psw"><b>Password</b></label>
+    <input type="password" placeholder="Enter Password" name="psw" id="psw" required>
+
+    <label for="psw-repeat"><b>Repeat Password</b></label>
+    <input type="password" placeholder="Repeat Password" name="psw-repeat" id="psw-repeat" required>
+    <hr>
+
+    <p>By creating an account you agree to our <a href="#">Terms & Privacy</a>.</p>
+    <button type="submit" class="registerbtn">Register</button>
+  </div>
+
+  <div class="container signin">
+    <p>Already have an account? <a href="#">Sign in</a>.</p>
+  </div>
+</form>
+
